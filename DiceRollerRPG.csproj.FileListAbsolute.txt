@@ -1,0 +1,10 @@
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\bin\Release\DiceRollerRPG.exe.config
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\bin\Release\DiceRollerRPG.exe
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\bin\Release\DiceRollerRPG.pdb
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.csproj.AssemblyReference.cache
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.Form1.resources
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.Properties.Resources.resources
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.csproj.GenerateResource.cache
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.csproj.CoreCompileInputs.cache
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.exe
+C:\Users\Jenadson\Documents\Aulas c#\DiceRollerRPG\DiceRollerRPG\obj\Release\DiceRollerRPG.pdb
